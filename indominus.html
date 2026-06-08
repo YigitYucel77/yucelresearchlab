@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Yücel Research Lab | Indominus Rex Data Sheet</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .page-wrapper { max-width: 1000px; margin: 0 auto; padding: 20px; line-height: 1.6; }
+        .blueprint-hero { width: 100%; border: 2px solid #333; margin-bottom: 40px; }
+        .data-section { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-bottom: 50px; align-items: start; }
+        .stats-table { width: 100%; border-collapse: collapse; background: #f4f4f4; margin-bottom: 20px; }
+        .stats-table th, .stats-table td { padding: 12px; border: 1px solid #ccc; text-align: left; }
+        .stats-table th { background: #333; color: #fff; width: 40%; }
+        .img-container img { width: 100%; height: auto; border: 1px solid #999; margin-bottom: 20px; display: block; }
+        .media-box { background: #eee; padding: 20px; border-radius: 8px; margin-top: 30px; }
+        .video-container { width: 100%; margin-top: 20px; border: 6px solid #333; border-radius: 10px; overflow: hidden; }
+        video { width: 100%; display: block; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo"><h1>YÜCEL RESEARCH LAB</h1></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="dna.html">DNA</a>
+            <a href="indominus.html">Indominus Rex</a>
+            <a href="uplink.html">Contact</a>
+        </nav>
+    </header>
+
+    <div class="page-wrapper">
+        <section>
+            <h2>Asset Profile: Indominus Rex</h2>
+            <img src="assets/images/indominusblueprint.jpg" alt="Indominus Blueprint" class="blueprint-hero">
+        </section>
+
+        <section class="data-section">
+            <div class="info-content">
+                <h3>Technical Specifications</h3>
+                <table class="stats-table">
+                    <tr><th>Height</th><td>6.0 Meters</td></tr>
+                    <tr><th>Length</th><td>15.2 Meters</td></tr>
+                    <tr><th>Weight</th><td>Est. 8-9 Tons</td></tr>
+                    <tr><th>Bite Force</th><td>15,000 - 20,000 PSI</td></tr>
+                    <tr><th>Primary DNA</th><td>Tyrannosaurus Rex</td></tr>
+                    <tr><th>Threat Level</th><td>Extreme (Omega)</td></tr>
+                </table>
+                <h3>Dental Morphology</h3>
+                <p>The specimen exhibits advanced dentition. The jaw structure is specifically modified to distribute extreme bite forces.</p>
+            </div>
+            
+            <div class="img-container">
+                <img src="assets/images/indominus_full.webp" alt="Indominus Full Body">
+                <img src="assets/images/indominus_teeth.avif" alt="Indominus Teeth">
+            </div>
+        </section>
+
+        <section class="media-box">
+            <h3>Incident Report: Behavioral Analysis</h3>
+            <audio controls>
+                <source src="assets/audio/roar.mp3" type="audio/mpeg">
+            </audio>
+
+            <div class="video-container">
+                <video controls playsinline>
+                    <source src="media/clip.mp4" type="video/mp4">
+                </video>
+            </div>
+        </section>
+    </div>
+
+</body>
+</html>
